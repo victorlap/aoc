@@ -1,5 +1,5 @@
-function part1(text) {
-    const lines = text.split("\n");
+function part1(input) {
+    const lines = input.split("\n");
     const buckets = lines.reduce((acc, line) => {
         acc[line] = (acc?.[line] ?? 0) + 1
         return acc;
@@ -9,8 +9,8 @@ function part1(text) {
     return sorted[0][0] * sorted[1][0] * sorted[2][0]
 }
 
-function part2(text) {
-    const lines = text.split("\n");
+function part2(input) {
+    const lines = input.split("\n");
     const buckets = lines.reduce((acc, line) => {
         acc[line] = (acc?.[line] ?? 0) + 1
         return acc;
