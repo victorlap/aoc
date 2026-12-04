@@ -1,3 +1,5 @@
+import { time } from "./utils/time";
+
 function part1(input) {
     const TREE = "#";
     const grid = input.split("\n").map(s => s.split(''));
@@ -71,7 +73,7 @@ function squareBetween(vecA, vecB) {
 const file = Bun.file("day03.in");
 const input = (await file.text()).trim();
 
-const ans1 = part1(input);
+const ans1 = time(() => part1(input));
 console.log(ans1);
-const ans2 = part2(input);
+const ans2 = time(() => part2(input));
 console.log(ans2);
