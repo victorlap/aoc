@@ -52,7 +52,5 @@ function fill(part0, code) {
 const file = Bun.file("day04.in");
 const input = (await file.text()).trim();
 
-const ans1 = time(() => part1(input));
-console.log(ans1);
-const ans2 = time(() => part2(input));
-console.log(ans2);
+time('part1', () => part1(input));
+time('part2', () => part2(input));

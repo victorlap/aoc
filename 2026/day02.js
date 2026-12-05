@@ -1,3 +1,5 @@
+import { time } from "./utils/time";
+
 function part1(input) {
     const loop = "roygbv"
     let distance = 0;
@@ -29,7 +31,5 @@ function part2(input) {
 const file = Bun.file("day02.in");
 const input = (await file.text()).trim();
 
-const ans1 = part1(input);
-console.log(ans1);
-const ans2 = part2(input);
-console.log(ans2);
+time('part1', () => part1(input));
+time('part2', () => part2(input));
