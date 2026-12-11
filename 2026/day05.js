@@ -18,7 +18,7 @@ function part1(input) {
         memoiz = answers;
     }
 
-    return memoiz.reduce((p, c) => p + c, 0);
+    return memoiz.sum()
 }
 
 function part2(input) {
@@ -41,7 +41,7 @@ function part2(input) {
         memoiz = answers;
     }
 
-    return memoiz.reduce((p, c) => p + c, 0);
+    return memoiz.sum()
 }
 
 function parseButtons(input) {
