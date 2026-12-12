@@ -6,6 +6,8 @@ declare global {
   interface Array<T> {
     sum(): number
     product(): number
+    min(): number
+    max(): number
     uniques(): T[]
   }
 }
@@ -28,6 +30,20 @@ Object.defineProperty(Array.prototype, 'product', {
   enumerable: false,
   value: function () {
     return this.reduce((a: number, v: number) => a * v, 1)
+  },
+})
+
+Object.defineProperty(Array.prototype, 'min', {
+  enumerable: false,
+  value: function () {
+    return this.reduce((a: number, v: number) => Math.min(a,v), +Infinity)
+  },
+})
+
+Object.defineProperty(Array.prototype, 'max', {
+  enumerable: false,
+  value: function () {
+    return this.reduce((a: number, v: number) => Math.max(a,v), -Infinity)
   },
 })
 
